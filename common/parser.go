@@ -71,7 +71,7 @@ func (this *Parser) getFirmeDataset() string {
 
 func (this *Parser) parseReprezentanti() []map[string]string {
 	data := readData(filepath.Join(config.DataDirectory, "od_reprezentanti_legali.csv"))
-	return this.expectFieldCount(data, 10)
+	return this.expectFieldCount(data, 11)
 }
 
 func (this *Parser) getReprezentantiDataset() string {
